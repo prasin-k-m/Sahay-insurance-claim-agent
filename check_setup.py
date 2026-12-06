@@ -1,7 +1,7 @@
 import os
 import time
 
-from sahay import config  # loads .env and supplies default model names
+from sahay import config  # noqa: F401  (loads .env and supplies default model names)
 from sahay.llm import get_llm, model_names
 
 if not os.getenv("GOOGLE_API_KEY"):
