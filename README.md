@@ -10,6 +10,8 @@ Hindi, Tamil), and prepares the claim packet. **A person approves. Sahay never s
 
 > All data in this project is synthetic. Do not upload real personal or medical documents.
 
+**Demo video:** (paste the link here)
+
 ## How it works
 
 ```
@@ -39,7 +41,7 @@ Design choices that make it reliable (see `docs/architecture.md`):
 python -m venv .venv
 .venv\Scripts\activate            # Windows   (Mac/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
-python -m pytest -q               # 51 tests
+python -m pytest -q               # 54 tests
 streamlit run app/streamlit_app.py
 ```
 
@@ -54,10 +56,15 @@ python -m eval.run_eval --live 10      # test the AI reading on 10 cases (needs 
 
 ## Evaluation
 
-58 synthetic cases with deliberately planted mistakes (11 defect types, 2 policies). Results are
-in `eval/results.md`. Read `docs/limitations.md` before quoting any number: the expected answers
-come from the same generator that plants the defects, so this is a regression and consistency
-test, not proof of accuracy on real policies.
+**1. Rule checks (no AI): 58 synthetic cases.** The cases have deliberately planted mistakes
+(11 defect types, 2 policies). Results are in `eval/results.md`. Read `docs/limitations.md`
+before quoting any number: the expected answers come from the same generator that plants the
+defects, so this is a regression and consistency test, not proof of accuracy on real policies.
+
+**2. AI document reading (live, Gemini): 5 cases.** Every field was read correctly (details in
+`eval/results_live.md`). The 5 cases were the first five in the set, all clean cases from
+policy A, so this is a small sample from one policy layout. It does not show accuracy on other
+policies or on cases with planted defects.
 
 ## Tools, models and libraries
 
@@ -73,6 +80,6 @@ sahay/        schemas, rules, mcp_server, agent, extraction, llm, translate, pac
 app/          Streamlit screen
 scripts/      synthetic data generator
 eval/         labelled cases and evaluation runner
-tests/        51 tests (rules, MCP + agent loop with a scripted model, packet, UI, eval)
+tests/        54 tests (rules, MCP + agent loop with a scripted model, packet, UI, eval)
 docs/         architecture, limitations, demo script
 ```
