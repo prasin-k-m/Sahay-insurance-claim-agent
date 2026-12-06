@@ -10,7 +10,7 @@ Hindi, Tamil), and prepares the claim packet. **A person approves. Sahay never s
 
 > All data in this project is synthetic. Do not upload real personal or medical documents.
 
-**Demo video:** (paste the link here)
+**Demo video:** https://youtu.be/tCpBPzclexw?si=G_eYnXEyUyUaQts0
 
 ## How it works
 
