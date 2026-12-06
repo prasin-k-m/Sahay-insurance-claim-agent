@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Gopalan Nair
+Hospital: Demo Care Hospital
+Diagnosis: Viral pneumonia
+Date of admission: 17 Sep 2026 11:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 19 Sep 2026 04:00
+Total amount claimed: Rs 120000

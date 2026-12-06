@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Divya Krishnan
+Hospital: Test Mission Hospital
+Diagnosis: Acute appendicitis
+Date of admission: 01 Jun 2026 14:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 02 Jun 2026 20:00
+Total amount claimed: Rs 79000

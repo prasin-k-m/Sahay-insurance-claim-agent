@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Gopalan Nair
+Diagnosis: Urinary tract infection with fever
+Medicines as advised.

@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Meera Nair
+Diagnosis: Viral pneumonia
+Medicines as advised.

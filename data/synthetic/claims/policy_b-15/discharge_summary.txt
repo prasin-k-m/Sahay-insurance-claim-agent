@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient name: Sunitha Pillai
+Final diagnosis: Dengue fever
+Admission: 27 Aug 2026 15:00 (Planned)
+Cause: Illness
+Discharge date: 03 Sep 2026

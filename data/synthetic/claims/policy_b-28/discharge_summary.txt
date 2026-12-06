@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Sunitha PPillai
+Final diagnosis: Cosmetic surgery (elective)
+Admission: 26 Sep 2026 19:00 (Planned)
+Cause: Illness
+Discharge date: 01 Oct 2026

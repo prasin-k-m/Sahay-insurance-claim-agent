@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Gopalan Nair
+Diagnosis: Dental treatment (elective)
+Medicines as advised.

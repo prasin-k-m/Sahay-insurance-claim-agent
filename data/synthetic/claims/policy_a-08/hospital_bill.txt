@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Meera Nair
+Diagnosis: Viral pneumonia
+Admitted: 23 Feb 2027 10:00
+Discharged: 26 Feb 2027
+Room rent per day: Rs 3200
+Total bill amount: Rs 187000

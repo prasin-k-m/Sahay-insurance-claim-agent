@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Suresh Varma
+Diagnosis: Urinary tract infection with fever
+Admitted: 16 Aug 2026 18:00
+Discharged: 22 Aug 2026
+Room rent per day: Rs 5200
+Total bill amount: Rs 162500

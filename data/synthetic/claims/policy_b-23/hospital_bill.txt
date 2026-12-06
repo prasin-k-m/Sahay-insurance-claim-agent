@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient: Rajesh Pillai
+Diagnosis: Dengue fever
+Admitted: 29 Jun 2026 20:00
+Discharged: 05 Jul 2026
+Room rent per day: Rs 3400
+Total bill amount: Rs 386000

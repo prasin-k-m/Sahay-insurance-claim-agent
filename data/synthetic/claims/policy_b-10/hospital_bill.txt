@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Sunitha Pillai
+Diagnosis: Typhoid fever
+Admitted: 06 Mar 2026 09:00
+Discharged: 09 Mar 2026
+Room rent per day: Rs 3900
+Total bill amount: Rs 209500

@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Gopalan Nair
+Diagnosis: Fracture of leg after a road accident
+Medicines as advised.

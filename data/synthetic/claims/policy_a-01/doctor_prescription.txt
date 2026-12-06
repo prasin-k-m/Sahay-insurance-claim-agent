@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Asha Nair
+Diagnosis: Acute gastroenteritis
+Medicines as advised.

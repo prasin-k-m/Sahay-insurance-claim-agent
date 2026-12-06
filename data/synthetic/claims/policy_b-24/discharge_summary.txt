@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Rajesh Pillai
+Final diagnosis: Viral pneumonia
+Admission: 26 Jul 2026 12:00 (Emergency)
+Cause: Illness
+Discharge date: 30 Jul 2026

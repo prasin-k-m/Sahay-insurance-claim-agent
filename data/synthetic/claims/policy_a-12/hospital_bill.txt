@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Asha Nair
+Diagnosis: Inguinal hernia repair
+Admitted: 08 Jul 2026 07:00
+Discharged: 12 Jul 2026
+Room rent per day: Rs 4100
+Total bill amount: Rs 157000

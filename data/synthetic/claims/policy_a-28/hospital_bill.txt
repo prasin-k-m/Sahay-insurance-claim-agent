@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Asha Nair
+Diagnosis: Dental treatment (elective)
+Admitted: 12 Sep 2026 19:00
+Discharged: 19 Sep 2026
+Room rent per day: Rs 2700
+Total bill amount: Rs 41000

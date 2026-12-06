@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Sunitha Pillai
+Final diagnosis: Viral pneumonia
+Admission: 26 Jul 2026 15:00 (Planned)
+Cause: Illness
+Discharge date: 29 Jul 2026

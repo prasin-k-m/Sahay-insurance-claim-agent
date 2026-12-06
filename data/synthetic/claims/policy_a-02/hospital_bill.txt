@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Gopalan Nair
+Diagnosis: Typhoid fever
+Admitted: 18 Sep 2026 20:00
+Discharged: 24 Sep 2026
+Room rent per day: Rs 2500
+Total bill amount: Rs 101000

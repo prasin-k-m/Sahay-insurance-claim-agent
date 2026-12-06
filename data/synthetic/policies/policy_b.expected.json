@@ -1,0 +1,67 @@
+{
+  "policy_number": "SYN-B-2002",
+  "insurer_name": "Sample Health Cover Ltd",
+  "policyholder_name": "Rajesh Pillai",
+  "insured_members": [
+    "Rajesh Pillai",
+    "Sunitha Pillai",
+    "Arjun Pillai"
+  ],
+  "policy_start": "2026-03-01",
+  "policy_end": "2027-02-28",
+  "sum_insured": 300000,
+  "initial_waiting_days": 15,
+  "specified_illness_waiting_months": 12,
+  "specified_illnesses": [
+    "cataract",
+    "hernia"
+  ],
+  "room_rent_limit_per_day": null,
+  "notice_deadline_hours": 24,
+  "required_documents": [
+    "claim form",
+    "hospital bill",
+    "discharge summary",
+    "ID proof"
+  ],
+  "exclusions": [
+    {
+      "name": "cosmetic surgery",
+      "clause": "5.1"
+    },
+    {
+      "name": "obesity treatment",
+      "clause": "5.4"
+    }
+  ],
+  "clause_refs": [
+    {
+      "term": "policy_period",
+      "clause": "3.1"
+    },
+    {
+      "term": "member",
+      "clause": "3.2"
+    },
+    {
+      "term": "sum_insured",
+      "clause": "4.1"
+    },
+    {
+      "term": "initial_waiting",
+      "clause": "5.2"
+    },
+    {
+      "term": "specified_illness",
+      "clause": "5.3"
+    },
+    {
+      "term": "notice",
+      "clause": "7.1"
+    },
+    {
+      "term": "documents",
+      "clause": "7.4"
+    }
+  ]
+}

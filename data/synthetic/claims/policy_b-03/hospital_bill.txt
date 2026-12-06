@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient: Sunitha Pillai
+Diagnosis: Viral pneumonia
+Admitted: 15 Jul 2026 07:00
+Discharged: 18 Jul 2026
+Room rent per day: Rs 3100
+Total bill amount: Rs 54500

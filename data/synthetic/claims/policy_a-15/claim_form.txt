@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Asha Nair
+Hospital: Test Mission Hospital
+Diagnosis: Typhoid fever
+Date of admission: 05 Sep 2026 12:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: not recorded
+Total amount claimed: Rs 77000

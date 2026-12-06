@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Asha Nair
+Diagnosis: Typhoid fever
+Admitted: 05 Sep 2026 12:00
+Discharged: 07 Sep 2026
+Room rent per day: Rs 3900
+Total bill amount: Rs 77000

@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Asha Nair
+Diagnosis: Acute appendicitis
+Admitted: 24 Aug 2026 16:00
+Discharged: 30 Aug 2026
+Room rent per day: Rs 2800
+Total bill amount: Rs 103000

@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Gopalan Nair
+Diagnosis: Viral pneumonia
+Medicines as advised.

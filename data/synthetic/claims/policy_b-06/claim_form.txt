@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-B-2002
+Patient name: Arjun Pillai
+Hospital: Test Mission Hospital
+Diagnosis: Fracture of leg after a road accident
+Date of admission: 09 Mar 2026 11:00
+Type of admission: Emergency
+Cause: Accident
+Insurer informed on: 09 Mar 2026 14:00
+Total amount claimed: Rs 139500

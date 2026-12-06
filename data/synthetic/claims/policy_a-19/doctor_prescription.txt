@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Gopalan Naiir
+Diagnosis: Acute appendicitis
+Medicines as advised.

@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-B-2002
+Patient name: Arjun PPillai
+Hospital: Demo Care Hospital
+Diagnosis: Viral pneumonia
+Date of admission: 08 Nov 2026 19:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 09 Nov 2026 01:00
+Total amount claimed: Rs 76000

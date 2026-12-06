@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient: Sunitha Pillai
+Diagnosis: Bilateral cataract surgery
+Admitted: 14 Nov 2026 17:00
+Discharged: 18 Nov 2026
+Room rent per day: Rs 2600
+Total bill amount: Rs 98000

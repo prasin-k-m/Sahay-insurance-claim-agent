@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Meera Nair
+Final diagnosis: Viral pneumonia
+Admission: 23 Feb 2027 10:00 (Emergency)
+Cause: Illness
+Discharge date: 26 Feb 2027

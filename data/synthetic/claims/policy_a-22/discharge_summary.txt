@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Divya Krishnan
+Final diagnosis: Acute appendicitis
+Admission: 01 Jun 2026 14:00 (Emergency)
+Cause: Illness
+Discharge date: 06 Jun 2026

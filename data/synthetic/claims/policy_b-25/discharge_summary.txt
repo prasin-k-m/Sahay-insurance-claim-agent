@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Rajesh Pillai
+Final diagnosis: Obesity treatment (elective)
+Admission: 26 Sep 2026 14:00 (Planned)
+Cause: Illness
+Discharge date: 02 Oct 2026

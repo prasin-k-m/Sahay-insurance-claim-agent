@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-B-2002
+Patient name: Sunitha Pillai
+Hospital: Test Mission Hospital
+Diagnosis: Acute gastroenteritis
+Date of admission: 07 Nov 2026 20:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 09 Nov 2026 05:00
+Total amount claimed: Rs 233000

@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Gopalan Nair
+Diagnosis: Acute gastroenteritis
+Medicines as advised.

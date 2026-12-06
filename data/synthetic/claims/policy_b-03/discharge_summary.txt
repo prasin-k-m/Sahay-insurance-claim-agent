@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient name: Sunitha Pillai
+Final diagnosis: Viral pneumonia
+Admission: 15 Jul 2026 07:00 (Emergency)
+Cause: Illness
+Discharge date: 18 Jul 2026

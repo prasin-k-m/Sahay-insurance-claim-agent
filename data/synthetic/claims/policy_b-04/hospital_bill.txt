@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient: Arjun Pillai
+Diagnosis: Dengue fever
+Admitted: 30 Jul 2026 08:00
+Discharged: 05 Aug 2026
+Room rent per day: Rs 5400
+Total bill amount: Rs 239500

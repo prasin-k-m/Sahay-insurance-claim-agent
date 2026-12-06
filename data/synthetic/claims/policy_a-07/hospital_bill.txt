@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Gopalan Nair
+Diagnosis: Acute gastroenteritis
+Admitted: 30 Jan 2027 10:00
+Discharged: 05 Feb 2027
+Room rent per day: Rs 4000
+Total bill amount: Rs 264000

@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Gopalan Nair
+Diagnosis: Urinary tract infection with fever
+Admitted: 13 Jul 2026 20:00
+Discharged: 17 Jul 2026
+Room rent per day: Rs 4600
+Total bill amount: Rs 165500

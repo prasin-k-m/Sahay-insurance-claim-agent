@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Arjun Pillai
+Final diagnosis: Fracture of leg after a road accident
+Admission: 09 Mar 2026 11:00 (Emergency)
+Cause: Accident
+Discharge date: 13 Mar 2026

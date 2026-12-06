@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Rajesh Pillai
+Diagnosis: Bilateral cataract surgery
+Admitted: 13 Oct 2026 11:00
+Discharged: 20 Oct 2026
+Room rent per day: Rs 3600
+Total bill amount: Rs 62500

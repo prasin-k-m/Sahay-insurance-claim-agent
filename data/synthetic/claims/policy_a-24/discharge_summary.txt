@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient name: Meera Nair
+Final diagnosis: Typhoid fever
+Admission: 14 Jun 2026 07:00 (Planned)
+Cause: Illness
+Discharge date: 19 Jun 2026

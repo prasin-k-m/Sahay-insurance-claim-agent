@@ -1,0 +1,13 @@
+langchain==1.5.2
+langgraph==1.2.24
+langchain-google-genai==4.5.3
+langchain-mcp-adapters==0.3.2
+fastmcp==3.4.11
+mcp==1.30.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+streamlit==1.67.0
+pypdf==7.2.0
+reportlab==5.1.2
+pytest==9.2.0
+ruff==0.17.6

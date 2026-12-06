@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient name: Meeraa Nair
+Final diagnosis: Cosmetic surgery (elective)
+Admission: 11 Jul 2026 15:00 (Planned)
+Cause: Illness
+Discharge date: 13 Jul 2026

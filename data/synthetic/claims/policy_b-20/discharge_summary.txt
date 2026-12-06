@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient name: Rajeshh Pillai
+Final diagnosis: Dengue fever
+Admission: 09 Jul 2026 18:00 (Emergency)
+Cause: Illness
+Discharge date: 12 Jul 2026

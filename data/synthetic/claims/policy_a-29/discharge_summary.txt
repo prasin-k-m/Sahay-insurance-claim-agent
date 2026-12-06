@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient name: Asha Nair
+Final diagnosis: Acute appendicitis
+Admission: 17 Sep 2026 19:00 (Emergency)
+Cause: Illness
+Discharge date: 20 Sep 2026

@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Sunitha Pillai
+Diagnosis: Dengue fever
+Admitted: 27 Aug 2026 15:00
+Discharged: 03 Sep 2026
+Room rent per day: Rs 5400
+Total bill amount: Rs 131500

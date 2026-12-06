@@ -1,0 +1,16 @@
+HEALTH INSURANCE POLICY (SYNTHETIC DOCUMENT FOR TESTING ONLY)
+Insurer: Demo Insurer Ltd
+Policy number: SYN-A-1001
+Policyholder: Asha Nair
+
+Clause 2.1 Policy period: from 2026-01-01 to 2026-12-31 (both dates included).
+Clause 2.3 Insured members: Asha Nair; Gopalan Nair; Meera Nair.
+Clause 3.1 Sum insured: Rs 500000 for the policy year.
+Clause 3.4 Room rent: limited to Rs 5000 per day.
+Clause 4.1 Initial waiting period: 30 days from the policy start date. It does not apply to accidents.
+Clause 4.2 Waiting period for listed illnesses: 24 months from the policy start date for: cataract, hernia, kidney stone.
+Clause 4.3 Exclusion: cosmetic surgery is not covered.
+Clause 4.5 Exclusion: dental treatment is not covered.
+Clause 4.7 Exclusion: infertility treatment is not covered.
+Clause 6.1 Notice of claim: for an emergency admission the insurer must be informed within 48 hours of admission. For a planned admission the insurer must be informed at least 48 hours before admission.
+Clause 6.3 Documents required with every claim: claim form, hospital bill, discharge summary, doctor prescription, ID proof.

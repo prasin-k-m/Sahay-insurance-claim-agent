@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Gopalan Nair
+Hospital: Demo Care Hospital
+Diagnosis: Urinary tract infection with fever
+Date of admission: 13 Jul 2026 20:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 14 Jul 2026 03:00
+Total amount claimed: Rs 165500

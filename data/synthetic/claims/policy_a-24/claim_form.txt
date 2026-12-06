@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Meera Nair
+Hospital: Demo Care Hospital
+Diagnosis: Typhoid fever
+Date of admission: 14 Jun 2026 07:00
+Type of admission: Planned
+Cause: Illness
+Insurer informed on: 07 Jun 2026 21:00
+Total amount claimed: Rs 534000

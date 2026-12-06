@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-B-2002
+Patient name: Sunitha Pillai
+Hospital: Sample City Hospital
+Diagnosis: Bilateral cataract surgery
+Date of admission: 14 Nov 2026 17:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 15 Nov 2026 11:00
+Total amount claimed: Rs 98000

@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Arjun Pillai
+Diagnosis: Fracture of leg after a road accident
+Admitted: 09 Mar 2026 11:00
+Discharged: 13 Mar 2026
+Room rent per day: Rs 4300
+Total bill amount: Rs 139500

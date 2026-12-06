@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Gopalan Nair
+Hospital: Sample City Hospital
+Diagnosis: Acute appendicitis
+Date of admission: 26 May 2026 14:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 29 May 2026 00:00
+Total amount claimed: Rs 148500

@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient name: Sunitha Pillai
+Final diagnosis: Bilateral cataract surgery
+Admission: 14 Nov 2026 17:00 (Emergency)
+Cause: Illness
+Discharge date: 18 Nov 2026

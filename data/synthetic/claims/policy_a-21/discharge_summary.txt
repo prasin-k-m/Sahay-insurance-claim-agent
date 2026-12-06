@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient name: Suresh Varma
+Final diagnosis: Acute gastroenteritis
+Admission: 28 Jul 2026 17:00 (Emergency)
+Cause: Illness
+Discharge date: 02 Aug 2026

@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Meera Nair
+Hospital: Test Mission Hospital
+Diagnosis: Inguinal hernia repair
+Date of admission: 18 Jul 2026 15:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 20 Jul 2026 09:00
+Total amount claimed: Rs 246000

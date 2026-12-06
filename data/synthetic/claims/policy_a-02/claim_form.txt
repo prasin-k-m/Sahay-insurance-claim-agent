@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Gopalan Nair
+Hospital: Test Mission Hospital
+Diagnosis: Typhoid fever
+Date of admission: 18 Sep 2026 20:00
+Type of admission: Planned
+Cause: Illness
+Insurer informed on: 11 Sep 2026 23:00
+Total amount claimed: Rs 101000

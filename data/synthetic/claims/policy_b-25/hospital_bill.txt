@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Rajesh Pillai
+Diagnosis: Obesity treatment (elective)
+Admitted: 26 Sep 2026 14:00
+Discharged: 02 Oct 2026
+Room rent per day: Rs 4700
+Total bill amount: Rs 103000

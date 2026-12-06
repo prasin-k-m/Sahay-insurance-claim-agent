@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Asha Nair
+Hospital: Demo Care Hospital
+Diagnosis: Acute gastroenteritis
+Date of admission: 06 Sep 2026 15:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 08 Sep 2026 09:00
+Total amount claimed: Rs 199000

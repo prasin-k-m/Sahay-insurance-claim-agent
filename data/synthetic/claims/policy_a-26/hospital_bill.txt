@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient: Meera Nair
+Diagnosis: Viral pneumonia
+Admitted: 08 Aug 2026 11:00
+Discharged: 12 Aug 2026
+Room rent per day: Rs 6000
+Total bill amount: Rs 138000

@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient name: Sunitha Pillai
+Final diagnosis: Typhoid fever
+Admission: 06 Mar 2026 09:00 (Emergency)
+Cause: Illness
+Discharge date: 09 Mar 2026

@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Sunitha Pillai
+Final diagnosis: Acute appendicitis
+Admission: 03 Dec 2026 07:00 (Planned)
+Cause: Illness
+Discharge date: 08 Dec 2026

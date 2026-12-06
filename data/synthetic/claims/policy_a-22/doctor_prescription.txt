@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Divya Krishnan
+Diagnosis: Acute appendicitis
+Medicines as advised.

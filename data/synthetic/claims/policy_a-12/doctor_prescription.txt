@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Asha Nair
+Diagnosis: Inguinal hernia repair
+Medicines as advised.

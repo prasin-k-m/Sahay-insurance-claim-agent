@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-B-2002
+Patient name: Sunitha Pillai
+Hospital: Sample City Hospital
+Diagnosis: Cosmetic surgery (elective)
+Date of admission: 16 Jul 2026 19:00
+Type of admission: Planned
+Cause: Illness
+Insurer informed on: 13 Jul 2026 19:00
+Total amount claimed: Rs 232500

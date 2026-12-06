@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Meera Nair
+Hospital: Test Mission Hospital
+Diagnosis: Typhoid fever
+Date of admission: 19 Jan 2026 09:00
+Type of admission: Planned
+Cause: Illness
+Insurer informed on: 15 Jan 2026 20:00
+Total amount claimed: Rs 160000

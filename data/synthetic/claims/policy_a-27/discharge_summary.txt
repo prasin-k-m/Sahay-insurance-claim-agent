@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient name: Gopalan Nair
+Final diagnosis: Dental treatment (elective)
+Admission: 27 Aug 2026 14:00 (Planned)
+Cause: Illness
+Discharge date: 01 Sep 2026

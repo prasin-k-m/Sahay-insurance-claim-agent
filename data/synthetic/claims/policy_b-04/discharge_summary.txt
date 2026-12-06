@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient name: Arjun Pillai
+Final diagnosis: Dengue fever
+Admission: 30 Jul 2026 08:00 (Emergency)
+Cause: Illness
+Discharge date: 05 Aug 2026

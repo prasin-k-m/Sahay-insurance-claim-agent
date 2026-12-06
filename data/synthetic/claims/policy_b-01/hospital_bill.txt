@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Rajesh Pillai
+Diagnosis: Viral pneumonia
+Admitted: 23 Jul 2026 13:00
+Discharged: 30 Jul 2026
+Room rent per day: Rs 4700
+Total bill amount: Rs 234000

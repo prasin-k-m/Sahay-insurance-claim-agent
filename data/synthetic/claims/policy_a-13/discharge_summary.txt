@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Gopalan Nair
+Final diagnosis: Typhoid fever
+Admission: 06 Jul 2026 18:00 (Emergency)
+Cause: Illness
+Discharge date: 10 Jul 2026

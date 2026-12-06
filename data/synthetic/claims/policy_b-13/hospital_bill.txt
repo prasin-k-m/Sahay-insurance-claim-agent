@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Sunitha Pillai
+Diagnosis: Acute gastroenteritis
+Admitted: 07 Nov 2026 20:00
+Discharged: 14 Nov 2026
+Room rent per day: Rs 4500
+Total bill amount: Rs 233000

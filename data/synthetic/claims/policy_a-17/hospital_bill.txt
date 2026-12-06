@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Gopalan Nair
+Diagnosis: Viral pneumonia
+Admitted: 17 Sep 2026 11:00
+Discharged: 23 Sep 2026
+Room rent per day: Rs 4600
+Total bill amount: Rs 120000

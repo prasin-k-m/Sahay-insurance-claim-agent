@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Suresh Varma
+Final diagnosis: Urinary tract infection with fever
+Admission: 16 Aug 2026 18:00 (Planned)
+Cause: Illness
+Discharge date: 22 Aug 2026

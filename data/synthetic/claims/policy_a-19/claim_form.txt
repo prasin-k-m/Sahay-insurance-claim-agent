@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Gopalan Naiir
+Hospital: Test Mission Hospital
+Diagnosis: Acute appendicitis
+Date of admission: 07 Sep 2026 11:00
+Type of admission: Planned
+Cause: Illness
+Insurer informed on: 04 Sep 2026 01:00
+Total amount claimed: Rs 279000

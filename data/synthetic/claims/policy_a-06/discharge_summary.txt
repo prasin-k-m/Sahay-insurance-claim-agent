@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient name: Gopalan Nair
+Final diagnosis: Fracture of leg after a road accident
+Admission: 09 Jan 2026 11:00 (Emergency)
+Cause: Accident
+Discharge date: 14 Jan 2026

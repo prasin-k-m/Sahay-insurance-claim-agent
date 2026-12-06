@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient name: Meera Nair
+Final diagnosis: Acute gastroenteritis
+Admission: 06 May 2026 09:00 (Planned)
+Cause: Illness
+Discharge date: 13 May 2026

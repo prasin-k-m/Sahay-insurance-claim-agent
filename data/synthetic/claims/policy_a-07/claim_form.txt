@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Gopalan Nair
+Hospital: Test Mission Hospital
+Diagnosis: Acute gastroenteritis
+Date of admission: 30 Jan 2027 10:00
+Type of admission: Planned
+Cause: Illness
+Insurer informed on: 26 Jan 2027 20:00
+Total amount claimed: Rs 264000

@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Asha Nair
+Hospital: Test Mission Hospital
+Diagnosis: Acute appendicitis
+Date of admission: 03 Sep 2026 18:00
+Type of admission: Planned
+Cause: Illness
+Insurer informed on: 27 Aug 2026 22:00
+Total amount claimed: Rs 161000

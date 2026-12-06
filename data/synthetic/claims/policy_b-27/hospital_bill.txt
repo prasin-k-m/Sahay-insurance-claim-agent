@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Arjun Pillai
+Diagnosis: Typhoid fever
+Admitted: 19 Nov 2026 12:00
+Discharged: 24 Nov 2026
+Room rent per day: Rs 4500
+Total bill amount: Rs 143000

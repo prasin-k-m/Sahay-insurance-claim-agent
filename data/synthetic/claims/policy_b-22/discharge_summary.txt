@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Rahul Menon
+Final diagnosis: Acute appendicitis
+Admission: 08 Nov 2026 07:00 (Emergency)
+Cause: Illness
+Discharge date: 14 Nov 2026

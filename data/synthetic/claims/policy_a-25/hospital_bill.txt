@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Meera Nair
+Diagnosis: Acute gastroenteritis
+Admitted: 06 May 2026 09:00
+Discharged: 13 May 2026
+Room rent per day: Rs 6000
+Total bill amount: Rs 269000

@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Asha Nair
+Final diagnosis: Typhoid fever
+Admission: 05 Sep 2026 12:00 (Emergency)
+Cause: Illness
+Discharge date: 07 Sep 2026

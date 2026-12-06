@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Rajesh Pillai
+Diagnosis: Urinary tract infection with fever
+Admitted: 06 Dec 2026 10:00
+Discharged: 13 Dec 2026
+Room rent per day: Rs 3400
+Total bill amount: Rs 170000

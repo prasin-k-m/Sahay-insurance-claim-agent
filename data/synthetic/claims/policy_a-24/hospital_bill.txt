@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Meera Nair
+Diagnosis: Typhoid fever
+Admitted: 14 Jun 2026 07:00
+Discharged: 19 Jun 2026
+Room rent per day: Rs 4500
+Total bill amount: Rs 534000

@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Meera Nair
+Hospital: Test Mission Hospital
+Diagnosis: Viral pneumonia
+Date of admission: 23 Feb 2027 10:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 24 Feb 2027 17:00
+Total amount claimed: Rs 187000

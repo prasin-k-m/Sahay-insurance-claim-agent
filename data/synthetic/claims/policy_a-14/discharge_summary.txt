@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient name: Gopalan Nair
+Final diagnosis: Acute appendicitis
+Admission: 26 May 2026 14:00 (Emergency)
+Cause: Illness
+Discharge date: 02 Jun 2026

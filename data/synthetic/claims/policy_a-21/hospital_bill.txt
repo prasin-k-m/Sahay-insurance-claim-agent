@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Suresh Varma
+Diagnosis: Acute gastroenteritis
+Admitted: 28 Jul 2026 17:00
+Discharged: 02 Aug 2026
+Room rent per day: Rs 3500
+Total bill amount: Rs 161500

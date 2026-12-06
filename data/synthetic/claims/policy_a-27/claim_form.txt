@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Gopalan Nair
+Hospital: Sample City Hospital
+Diagnosis: Dental treatment (elective)
+Date of admission: 27 Aug 2026 14:00
+Type of admission: Planned
+Cause: Illness
+Insurer informed on: 23 Aug 2026 14:00
+Total amount claimed: Rs 123000

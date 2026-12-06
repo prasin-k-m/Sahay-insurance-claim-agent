@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-B-2002
+Patient name: Rajesh Pillai
+Hospital: Test Mission Hospital
+Diagnosis: Bilateral cataract surgery
+Date of admission: 13 Oct 2026 11:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 13 Oct 2026 22:00
+Total amount claimed: Rs 62500

@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-B-2002
+Patient name: Rahul Menon
+Hospital: Test Mission Hospital
+Diagnosis: Acute appendicitis
+Date of admission: 08 Nov 2026 07:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 08 Nov 2026 13:00
+Total amount claimed: Rs 81500

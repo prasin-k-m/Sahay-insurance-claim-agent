@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Asha Nair
+Diagnosis: Acute gastroenteritis
+Admitted: 06 Sep 2026 15:00
+Discharged: 11 Sep 2026
+Room rent per day: Rs 4200
+Total bill amount: Rs 199000

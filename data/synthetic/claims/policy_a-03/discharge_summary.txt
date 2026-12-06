@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient name: Gopalan Nair
+Final diagnosis: Urinary tract infection with fever
+Admission: 13 Jul 2026 20:00 (Emergency)
+Cause: Illness
+Discharge date: 17 Jul 2026

@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Gopalan Naiir
+Final diagnosis: Acute appendicitis
+Admission: 07 Sep 2026 11:00 (Planned)
+Cause: Illness
+Discharge date: 11 Sep 2026

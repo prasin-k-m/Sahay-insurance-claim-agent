@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Divya Krishnan
+Diagnosis: Acute appendicitis
+Admitted: 01 Jun 2026 14:00
+Discharged: 06 Jun 2026
+Room rent per day: Rs 4300
+Total bill amount: Rs 79000

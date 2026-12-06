@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient name: Asha Nair
+Final diagnosis: Acute gastroenteritis
+Admission: 06 Sep 2026 15:00 (Emergency)
+Cause: Illness
+Discharge date: 11 Sep 2026

@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Meera Nair
+Hospital: Demo Care Hospital
+Diagnosis: Acute gastroenteritis
+Date of admission: 06 May 2026 09:00
+Type of admission: Planned
+Cause: Illness
+Insurer informed on: 29 Apr 2026 23:00
+Total amount claimed: Rs 269000

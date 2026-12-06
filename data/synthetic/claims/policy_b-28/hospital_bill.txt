@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Sunitha PPillai
+Diagnosis: Cosmetic surgery (elective)
+Admitted: 26 Sep 2026 19:00
+Discharged: 01 Oct 2026
+Room rent per day: Rs 3400
+Total bill amount: Rs 382000

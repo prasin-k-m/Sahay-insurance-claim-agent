@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient name: Meera Nair
+Final diagnosis: Viral pneumonia
+Admission: 08 Aug 2026 11:00 (Planned)
+Cause: Illness
+Discharge date: 12 Aug 2026

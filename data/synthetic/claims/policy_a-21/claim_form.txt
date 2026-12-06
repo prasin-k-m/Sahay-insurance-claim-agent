@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Suresh Varma
+Hospital: Demo Care Hospital
+Diagnosis: Acute gastroenteritis
+Date of admission: 28 Jul 2026 17:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 29 Jul 2026 16:00
+Total amount claimed: Rs 161500

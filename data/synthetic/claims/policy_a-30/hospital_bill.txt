@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient: Meeraa Nair
+Diagnosis: Cosmetic surgery (elective)
+Admitted: 11 Jul 2026 15:00
+Discharged: 13 Jul 2026
+Room rent per day: Rs 4300
+Total bill amount: Rs 581000

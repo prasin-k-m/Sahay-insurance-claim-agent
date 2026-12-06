@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-B-2002
+Patient name: Sunitha Pillai
+Hospital: Demo Care Hospital
+Diagnosis: Dengue fever
+Date of admission: 27 Aug 2026 15:00
+Type of admission: Planned
+Cause: Illness
+Insurer informed on: not recorded
+Total amount claimed: Rs 131500

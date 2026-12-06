@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Asha Nair
+Diagnosis: Typhoid fever
+Medicines as advised.

@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Meera Nair
+Diagnosis: Acute gastroenteritis
+Medicines as advised.

@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Suresh Varma
+Diagnosis: Acute gastroenteritis
+Medicines as advised.

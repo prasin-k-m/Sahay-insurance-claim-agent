@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-A-1001
+Patient name: Asha Nair
+Hospital: Sample City Hospital
+Diagnosis: Acute appendicitis
+Date of admission: 17 Sep 2026 19:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 21 Sep 2026 11:00
+Total amount claimed: Rs 130000

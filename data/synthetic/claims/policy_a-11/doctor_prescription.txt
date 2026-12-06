@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Meera Nair
+Diagnosis: Inguinal hernia repair
+Medicines as advised.

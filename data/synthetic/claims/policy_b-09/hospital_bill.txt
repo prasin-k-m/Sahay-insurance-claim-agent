@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Sunitha Pillai
+Diagnosis: Urinary tract infection with fever
+Admitted: 04 Mar 2026 09:00
+Discharged: 09 Mar 2026
+Room rent per day: Rs 4400
+Total bill amount: Rs 207500

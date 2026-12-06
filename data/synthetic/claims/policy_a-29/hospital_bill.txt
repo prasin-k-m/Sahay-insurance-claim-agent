@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient: Asha Nair
+Diagnosis: Acute appendicitis
+Admitted: 17 Sep 2026 19:00
+Discharged: 20 Sep 2026
+Room rent per day: Rs 4200
+Total bill amount: Rs 130000

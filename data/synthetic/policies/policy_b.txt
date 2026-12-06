@@ -1,0 +1,15 @@
+HEALTH INSURANCE POLICY (SYNTHETIC DOCUMENT FOR TESTING ONLY)
+Insurer: Sample Health Cover Ltd
+Policy number: SYN-B-2002
+Policyholder: Rajesh Pillai
+
+Clause 3.1 Policy period: from 2026-03-01 to 2027-02-28 (both dates included).
+Clause 3.2 Insured members: Rajesh Pillai; Sunitha Pillai; Arjun Pillai.
+Clause 4.1 Sum insured: Rs 300000 for the policy year.
+Room rent: there is no daily room rent limit under this policy.
+Clause 5.2 Initial waiting period: 15 days from the policy start date. It does not apply to accidents.
+Clause 5.3 Waiting period for listed illnesses: 12 months from the policy start date for: cataract, hernia.
+Clause 5.1 Exclusion: cosmetic surgery is not covered.
+Clause 5.4 Exclusion: obesity treatment is not covered.
+Clause 7.1 Notice of claim: for an emergency admission the insurer must be informed within 24 hours of admission. For a planned admission the insurer must be informed at least 24 hours before admission.
+Clause 7.4 Documents required with every claim: claim form, hospital bill, discharge summary, ID proof.

@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Asha Nair
+Final diagnosis: Inguinal hernia repair
+Admission: 08 Jul 2026 07:00 (Emergency)
+Cause: Illness
+Discharge date: 12 Jul 2026

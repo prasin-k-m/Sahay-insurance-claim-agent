@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Sample City Hospital
+Patient: Gopalan Nair
+Diagnosis: Acute appendicitis
+Admitted: 20 Sep 2026 15:00
+Discharged: 27 Sep 2026
+Room rent per day: Rs 4500
+Total bill amount: Rs 264000

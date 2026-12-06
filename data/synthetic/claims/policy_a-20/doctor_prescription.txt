@@ -1,0 +1,4 @@
+PRESCRIPTION (SYNTHETIC)
+Patient: Meera Naair
+Diagnosis: Typhoid fever
+Medicines as advised.

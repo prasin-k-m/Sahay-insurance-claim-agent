@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Sunitha Pillai
+Diagnosis: Acute appendicitis
+Admitted: 03 Dec 2026 07:00
+Discharged: 08 Dec 2026
+Room rent per day: Rs 5400
+Total bill amount: Rs 192000

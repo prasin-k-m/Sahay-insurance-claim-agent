@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient name: Gopalan Nair
+Final diagnosis: Viral pneumonia
+Admission: 17 Sep 2026 11:00 (Emergency)
+Cause: Illness
+Discharge date: 23 Sep 2026

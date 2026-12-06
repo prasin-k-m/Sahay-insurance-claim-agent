@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Gopalan Nair
+Final diagnosis: Acute gastroenteritis
+Admission: 04 Jul 2026 12:00 (Emergency)
+Cause: Illness
+Discharge date: 11 Jul 2026

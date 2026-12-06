@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Meera Nair
+Final diagnosis: Inguinal hernia repair
+Admission: 18 Jul 2026 15:00 (Emergency)
+Cause: Illness
+Discharge date: 21 Jul 2026

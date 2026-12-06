@@ -1,0 +1,77 @@
+{
+  "policy_number": "SYN-A-1001",
+  "insurer_name": "Demo Insurer Ltd",
+  "policyholder_name": "Asha Nair",
+  "insured_members": [
+    "Asha Nair",
+    "Gopalan Nair",
+    "Meera Nair"
+  ],
+  "policy_start": "2026-01-01",
+  "policy_end": "2026-12-31",
+  "sum_insured": 500000,
+  "initial_waiting_days": 30,
+  "specified_illness_waiting_months": 24,
+  "specified_illnesses": [
+    "cataract",
+    "hernia",
+    "kidney stone"
+  ],
+  "room_rent_limit_per_day": 5000,
+  "notice_deadline_hours": 48,
+  "required_documents": [
+    "claim form",
+    "hospital bill",
+    "discharge summary",
+    "doctor prescription",
+    "ID proof"
+  ],
+  "exclusions": [
+    {
+      "name": "cosmetic surgery",
+      "clause": "4.3"
+    },
+    {
+      "name": "dental treatment",
+      "clause": "4.5"
+    },
+    {
+      "name": "infertility treatment",
+      "clause": "4.7"
+    }
+  ],
+  "clause_refs": [
+    {
+      "term": "policy_period",
+      "clause": "2.1"
+    },
+    {
+      "term": "member",
+      "clause": "2.3"
+    },
+    {
+      "term": "sum_insured",
+      "clause": "3.1"
+    },
+    {
+      "term": "room_rent",
+      "clause": "3.4"
+    },
+    {
+      "term": "initial_waiting",
+      "clause": "4.1"
+    },
+    {
+      "term": "specified_illness",
+      "clause": "4.2"
+    },
+    {
+      "term": "notice",
+      "clause": "6.1"
+    },
+    {
+      "term": "documents",
+      "clause": "6.3"
+    }
+  ]
+}

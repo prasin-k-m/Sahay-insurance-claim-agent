@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Rajesh Pillai
+Final diagnosis: Bilateral cataract surgery
+Admission: 13 Oct 2026 11:00 (Emergency)
+Cause: Illness
+Discharge date: 20 Oct 2026

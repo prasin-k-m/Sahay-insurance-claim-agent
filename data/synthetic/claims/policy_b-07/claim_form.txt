@@ -1,0 +1,10 @@
+CLAIM FORM (SYNTHETIC)
+Policy number: SYN-B-2002
+Patient name: Arjun Pillai
+Hospital: Sample City Hospital
+Diagnosis: Dengue fever
+Date of admission: 24 Mar 2027 10:00
+Type of admission: Emergency
+Cause: Illness
+Insurer informed on: 24 Mar 2027 20:00
+Total amount claimed: Rs 226000

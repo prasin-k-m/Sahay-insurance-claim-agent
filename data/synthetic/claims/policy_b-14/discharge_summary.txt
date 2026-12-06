@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Demo Care Hospital
+Patient name: Rajesh Pillai
+Final diagnosis: Urinary tract infection with fever
+Admission: 06 Dec 2026 10:00 (Emergency)
+Cause: Illness
+Discharge date: 13 Dec 2026

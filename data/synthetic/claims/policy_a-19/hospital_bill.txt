@@ -1,0 +1,8 @@
+HOSPITAL BILL (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient: Gopalan Naiir
+Diagnosis: Acute appendicitis
+Admitted: 07 Sep 2026 11:00
+Discharged: 11 Sep 2026
+Room rent per day: Rs 2900
+Total bill amount: Rs 279000

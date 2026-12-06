@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY (SYNTHETIC)
+Hospital: Test Mission Hospital
+Patient name: Asha Nair
+Final diagnosis: Acute appendicitis
+Admission: 24 Aug 2026 16:00 (Emergency)
+Cause: Illness
+Discharge date: 30 Aug 2026
